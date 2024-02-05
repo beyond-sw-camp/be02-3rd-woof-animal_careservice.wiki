@@ -8,4 +8,4 @@
 [상세 기능 바로가기](https://github.com/beyond-sw-camp/be02-3rd-woof-animal_careservice/wiki/03.-%EC%83%81%EC%84%B8-%EA%B8%B0%EB%8A%A5)
 
 # 4. 기능 구현
-[기능 구현 바로가기][(http://www.google.co.kr/)](https://github.com/beyond-sw-camp/be02-3rd-woof-animal_careservice/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
+[기능 구현 바로가기](https://github.com/beyond-sw-camp/be02-3rd-woof-animal_careservice/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
